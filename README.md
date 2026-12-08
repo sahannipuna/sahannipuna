@@ -1,4 +1,4 @@
-# Hi, I'm Jayasankar Sahan Nipuna 👋
+# Hi, I'm Sahan Nipuna 👋
 
 **Computer Science Undergraduate · Full-Stack Software & Web Developer · Aspiring AI Engineer**
 

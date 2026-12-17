@@ -3,7 +3,14 @@
 # Hi, I'm Sahan Nipuna 👋
 ### Computer Science Undergraduate · Full-Stack Software & Web Developer · Aspiring AI Engineer
 
-*Building production web platforms, desktop ERP/POS systems, and grounded AI services today while growing toward a career in AI Engineering.*
+*Building production web platforms, desktop POS systems, and personal AI/RAG projects using existing foundation models—while growing toward an AI Engineering career.*
+
+<p>
+  <a href="https://github.com/sahannipuna">
+    <img src="https://img.shields.io/badge/GitHub-sahannipuna-0284C7?style=flat-square&logo=github&logoColor=white&labelColor=0F172A" alt="GitHub Profile" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Applied_AI-0284C7?style=flat-square&labelColor=0F172A" alt="Focus Full-Stack and Applied AI" />
+</p>
 
 </div>
 
@@ -11,29 +18,29 @@
 
 ### About &amp; Engineering Direction
 
-I am a **Computer Science Undergraduate** with a **Certificate Programme in IT Applications (CPITA)** from **SLIIT**. My background is rooted in full-stack web development, offline-first desktop applications, and multi-tenant business systems.
+I am a **Computer Science undergraduate** and **Full-Stack Software &amp; Web Developer** focused on building reliable, maintainable software. My work spans production web platforms, multi-tenant business applications, offline-first desktop POS systems, and commercial websites built with TypeScript, Next.js, Node.js, C#/.NET, and PostgreSQL.
 
-As I step into the software industry, I am actively building on this engineering foundation to specialize in **Applied AI and Machine Learning**—focusing on Retrieval-Augmented Generation (RAG), vector search, and reliable LLM integration.
+Alongside full-stack engineering, I build personal **AI and Retrieval-Augmented Generation (RAG)** projects on top of existing foundation models—working on deterministic document chunking, vector search with PostgreSQL `pgvector`, structured LLM outputs, and automated evaluation as I grow toward an **AI Engineering** career.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ Full-Stack &amp; Enterprise Web</h4>
+      <h4>Full-Stack &amp; Enterprise Web</h4>
       <p>Designing scalable web platforms, REST APIs, custom authentication, double-entry accounting engines, and role-based admin dashboards.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🧠 Applied AI &amp; Retrieval (RAG)</h4>
+      <h4>Applied AI &amp; Retrieval (RAG)</h4>
       <p>Developing grounded RAG microservices with deterministic chunking, PostgreSQL <code>pgvector</code> indexing, structured LLM synthesis, and automated evaluation.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🖥️ Desktop &amp; Local-First Systems</h4>
+      <h4>Desktop &amp; Local-First Systems</h4>
       <p>Building cross-platform .NET / Avalonia UI applications with SQLite local-first persistence and cloud database synchronization.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🛡️ Testing &amp; Cloud Delivery</h4>
-      <p>Shipping production-ready software backed by Playwright E2E suites, xUnit tests, Docker containers, and CI/CD pipelines.</p>
+      <h4>Testing &amp; Cloud Delivery</h4>
+      <p>Shipping production software backed by Playwright E2E suites, xUnit tests, Docker containers, and CI/CD pipelines.</p>
     </td>
   </tr>
 </table>
@@ -45,8 +52,10 @@ As I step into the software industry, I am actively building on this engineering
 <table>
   <tr>
     <td width="100%" colspan="2" valign="top">
-      <code>PRODUCTION ENTERPRISE PLATFORM · v1.0.0</code>
-      <h3>🏗️ Nexora AccBots — Multi-Tenant Accounting &amp; Financial ERP Platform</h3>
+      <p>
+        <img src="https://img.shields.io/badge/PRODUCTION_ENTERPRISE_PLATFORM-v1.0.0-059669?style=flat-square&labelColor=0F172A" alt="Production Enterprise Platform v1.0.0" />
+      </p>
+      <h3>Nexora AccBots — Multi-Tenant Accounting &amp; Financial ERP Platform</h3>
       <p>
         End-to-end FinTech and corporate advisory platform serving Sri Lanka and GCC markets. Automates client onboarding, receipt vaults, interactive tax calculators, double-entry general ledger bookkeeping (real-time Trial Balance &amp; P&amp;L statements), custom JWT/HttpOnly authentication, and RBAC executive telemetry. Verified across 15 Playwright E2E test suites.
       </p>
@@ -57,8 +66,10 @@ As I step into the software industry, I am actively building on this engineering
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <code>AI RETRIEVAL (RAG) · COMPLETED</code>
-      <h4>🤖 DocuGrounded RAG</h4>
+      <p>
+        <img src="https://img.shields.io/badge/AI_RETRIEVAL_%28RAG%29-COMPLETED-059669?style=flat-square&labelColor=0F172A" alt="AI Retrieval (RAG) Completed" />
+      </p>
+      <h4>DocuGrounded RAG</h4>
       <p>
         Grounded Retrieval-Augmented Generation microservice &amp; CI/CD evaluation suite using deterministic sentence-boundary chunking, PostgreSQL 16 (<code>pgvector</code> HNSW indexing), and Google Gemini 2.5 Flash structured JSON synthesis with provenance citation popovers.
       </p>
@@ -67,8 +78,10 @@ As I step into the software industry, I am actively building on this engineering
       </p>
     </td>
     <td width="50%" valign="top">
-      <code>DESKTOP POS · COMPLETED</code>
-      <h4>🏪 Hardware Store POS System</h4>
+      <p>
+        <img src="https://img.shields.io/badge/DESKTOP_POS-COMPLETED-059669?style=flat-square&labelColor=0F172A" alt="Desktop POS Completed" />
+      </p>
+      <h4>Hardware Store POS System</h4>
       <p>
         Offline-first Windows desktop POS supporting multi-unit inventory (pieces, boxes, rolls, metres, kg, bags, cubic units), variants, tiered pricing, credit accounts, and supplier deliveries with local SQLite commits and Supabase cloud sync.
       </p>
@@ -77,15 +90,47 @@ As I step into the software industry, I am actively building on this engineering
       </p>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td width="100%" colspan="2" valign="top">
-      <code>ENTERPRISE DESKTOP · COMPLETED</code>
-      <h4>📊 AATS — Accounting, Audit, Tax &amp; Secretarial Desktop App</h4>
+    <td width="33%" valign="top">
       <p>
-        Enterprise desktop management solution supporting accounting, auditing, tax management, and corporate secretarial workflows—pairing an Avalonia UI (.NET 10) desktop client with an ASP.NET Core (.NET 10) Web API backend and Supabase PostgreSQL cloud persistence.
+        <img src="https://img.shields.io/badge/COMPLETED-059669?style=flat-square" alt="Completed" />
+        <img src="https://img.shields.io/badge/Private_Repository-334155?style=flat-square" alt="Private Repository" />
+      </p>
+      <h4>Tourism Website</h4>
+      <p>
+        Responsive tourism and destination web platform built for travel discovery and inquiry workflows.
       </p>
       <p>
-        <code>C#</code> <code>.NET 10</code> <code>Avalonia UI</code> <code>ASP.NET Core Web API</code> <code>Supabase PostgreSQL</code>
+        <code>TypeScript</code> · <code>🔒 Private Repository</code>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/COMPLETED-059669?style=flat-square" alt="Completed" />
+        <img src="https://img.shields.io/badge/Private_Repository-334155?style=flat-square" alt="Private Repository" />
+      </p>
+      <h4>Saloon Booking Website</h4>
+      <p>
+        Modern salon web platform featuring service showcases and appointment booking workflows.
+      </p>
+      <p>
+        <code>TypeScript</code> · <code>🔒 Private Repository</code>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <p>
+        <img src="https://img.shields.io/badge/COMPLETED-059669?style=flat-square" alt="Completed" />
+        <img src="https://img.shields.io/badge/Private_Repository-334155?style=flat-square" alt="Private Repository" />
+      </p>
+      <h4>Construction Website</h4>
+      <p>
+        Commercial construction company web platform showcasing services, completed works, and client inquiries.
+      </p>
+      <p>
+        <code>JavaScript</code> · <code>🔒 Private Repository</code>
       </p>
     </td>
   </tr>
@@ -98,13 +143,17 @@ As I step into the software industry, I am actively building on this engineering
 <table>
   <tr>
     <td width="50%" valign="top">
-      <code>IN PROGRESS · FULL-STACK WEB</code>
-      <h4>🛒 E-Commerce Marketplace Website</h4>
+      <p>
+        <img src="https://img.shields.io/badge/IN_PROGRESS-FULL--STACK_WEB-D97706?style=flat-square&labelColor=0F172A" alt="In Progress Full-Stack Web" />
+      </p>
+      <h4>E-Commerce Marketplace Website</h4>
       <p>Developing a full-stack online commerce platform covering dynamic multi-vendor storefronts, product catalogs, and order management.</p>
     </td>
     <td width="50%" valign="top">
-      <code>IN PROGRESS · HOSPITALITY WEB</code>
-      <h4>🏨 Hotel &amp; Booking Website</h4>
+      <p>
+        <img src="https://img.shields.io/badge/IN_PROGRESS-HOSPITALITY_WEB-D97706?style=flat-square&labelColor=0F172A" alt="In Progress Hospitality Web" />
+      </p>
+      <h4>Hotel &amp; Booking Website</h4>
       <p>Building a responsive hospitality web experience featuring room showcases, booking workflows, and local travel discovery.</p>
     </td>
   </tr>
@@ -117,50 +166,50 @@ As I step into the software industry, I am actively building on this engineering
 <div align="center">
 
 **Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8)
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![C#](https://img.shields.io/badge/C%23-0F172A?style=flat-square&logo=csharp&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8)
+![Dart](https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=38BDF8)
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
 
 **Frontend &amp; Desktop UI**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Avalonia UI](https://img.shields.io/badge/Avalonia_UI_.NET_10-8B44AC?style=flat-square&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
+![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=38BDF8)
+![Avalonia UI](https://img.shields.io/badge/Avalonia_UI_.NET_10-0F172A?style=flat-square&logo=dotnet&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=38BDF8)
+![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8)
 
 **Backend &amp; AI Engineering**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini_APIs-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector_&_RAG-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8)
+![Express.js](https://img.shields.io/badge/Express.js-0F172A?style=flat-square&logo=express&logoColor=38BDF8)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_.NET_10-0F172A?style=flat-square&logo=dotnet&logoColor=38BDF8)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini_APIs-0F172A?style=flat-square&logo=googlegemini&logoColor=38BDF8)
+![pgvector](https://img.shields.io/badge/pgvector_%26_RAG-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
 
 **Databases, Cloud &amp; DevOps**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_&_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=38BDF8)
+![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8)
+![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=38BDF8)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8)
+![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonwebservices&logoColor=38BDF8)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_%26_R2-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8)
+![Railway](https://img.shields.io/badge/Railway-0F172A?style=flat-square&logo=railway&logoColor=38BDF8)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=38BDF8)
 
 **Tools &amp; QA**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=38BDF8)
+![Playwright](https://img.shields.io/badge/Playwright-0F172A?style=flat-square&logo=playwright&logoColor=38BDF8)
+![xUnit](https://img.shields.io/badge/xUnit-0F172A?style=flat-square&logo=dotnet&logoColor=38BDF8)
+![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman&logoColor=38BDF8)
+![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=38BDF8)
 
 </div>
 
@@ -168,5 +217,6 @@ As I step into the software industry, I am actively building on this engineering
 
 ### Education &amp; Credentials
 
-- 🎓 **BSc (Hons) in Computer Science** — *Undergraduate (Current)*
-- 📜 **Certificate Programme in IT Applications (CPITA)** — *Sri Lanka Institute of Information Technology (SLIIT) · Feb 2023 – Aug 2023*
+- **BSc (Hons) in Computer Science** — University of Bedfordshire (UK), delivered at SLIIT City UNI · `2027 – 2028 (expected)`
+- **Higher National Diploma (HND) in Information Technology** — SLIIT City UNI · `2024 – 2026`
+- **Certificate Programme in IT Applications (CPITA)** — Sri Lanka Institute of Information Technology (SLIIT) · `Feb 2023 – Aug 2023`

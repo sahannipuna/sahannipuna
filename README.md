@@ -1,6 +1,6 @@
 # Sahan Nipuna
 
-I'm a Computer Science undergraduate working as a Full-Stack Software and Web Developer. I build end-to-end web platforms, multi-tenant ERPs, offline-first desktop systems, and grounded RAG pipelines—with a focus on root-cause debugging, data structures and algorithms, and behavior-based test harnesses that verify correctness across any valid implementation. Backed by BSc (Hons) Computer Science (University of Bedfordshire at SLIIT City UNI), HND in IT, and CPITA foundations from SLIIT.
+I'm a Computer Science undergraduate working as a Full-Stack Software and Web Developer. I build end-to-end web platforms, multi-tenant ERPs, offline-first desktop systems, and grounded RAG pipelines—with a focus on root-cause debugging, data structures and algorithms, and behavior-based test harnesses that verify correctness across any valid implementation. Backed by BSc (Hons) Computer Science (University of Bedfordshire at SLIIT City UNI), and CPITA foundations from SLIIT.
 
 ## Core Work
 - **Nexora AccBots v1.0.0** — Multi-tenant accounting & ERP platform (double-entry ledger, SL/UAE tax calculators, JWT/HttpOnly auth with SHA-256 session digests, RBAC telemetry, **15 Playwright E2E suites**).

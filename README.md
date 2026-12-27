@@ -52,6 +52,14 @@ Alongside full-stack engineering, I build personal **AI and Retrieval-Augmented 
 
 ---
 
+### Engineering Practices: Debugging, Data Structures &amp; Test Harnesses
+
+- **Systems Debugging &amp; Performance Troubleshooting:** Resolving query and index trade-offs (relational schemas, `pgvector` HNSW parameters), auth and session edge cases (JWT/HttpOnly cookie lifecycles with SHA-256 session digests), and E2E test stability (eliminating async race conditions in Playwright).
+- **Data Structures &amp; Algorithms in Practice:** Applying B-tree vs. HNSW vector indexing trade-offs, hashing and deduplication (session digests, idempotency keys, deterministic sentence-boundary chunking), explicit state transitions (double-entry ledger posting, offline-to-cloud sync), and retrieval precision/recall tuning.
+- **Benchmark &amp; Test Harness Readiness:** Building reproducible environments (Docker, pinned runtimes, isolated local database fixtures), writing invariant- and behavior-based tests that accept any valid fix rather than brittle implementation details, and identifying or dropping ambiguous specifications early. See [`coding-challenge-samples/`](./coding-challenge-samples/) for a sanitized example.
+
+---
+
 ### Featured Completed Projects
 
 <table>

@@ -1,0 +1,115 @@
+# Sanitized Reference Patch — Educational Example
+# Fixes floating-point drift using integer minor units, deterministic remainder allocation,
+# and SHA-256 payload digest verification for idempotency conflicts.
+
+--- a/env/ledger.ts
++++ b/env/ledger.ts
+@@ -1,3 +1,5 @@
++import { createHash } from "node:crypto";
++
+ export interface JournalLineInput {
+   accountId: string;
+   side: "debit" | "credit";
+@@ -16,33 +18,48 @@
+ }
+ 
+ export class InMemoryLedgerStore {
+   private entries: PostedJournalEntry[] = [];
+   private byIdempotencyKey = new Map<string, PostedJournalEntry>();
++  private digestsByKey = new Map<string, string>();
+   private nextId = 1;
++
++  private toCents(amount: number): number {
++    if (!Number.isFinite(amount)) {
++      throw new Error("Amount must be finite.");
++    }
++    return Math.round(amount * 100);
++  }
++
++  private hashLines(lines: JournalLineInput[]): string {
++    const normalized = lines.map((l) => ({
++      accountId: l.accountId,
++      side: l.side,
++      cents: this.toCents(l.amount),
++    }));
++    return createHash("sha256").update(JSON.stringify(normalized)).digest("hex");
++  }
+ 
+   postJournalEntry(request: PostJournalRequest): PostedJournalEntry {
+     if (!request.idempotencyKey || request.lines.length < 2) {
+       throw new Error("Invalid journal request.");
+     }
+ 
+-    // BUG 1: Returns cached entry without checking if payload matches.
++    const payloadDigest = this.hashLines(request.lines);
+     const existing = this.byIdempotencyKey.get(request.idempotencyKey);
+     if (existing) {
++      if (this.digestsByKey.get(request.idempotencyKey) !== payloadDigest) {
++        throw new Error("Idempotency key reused with a conflicting payload.");
++      }
+       return existing;
+     }
+ 
+-    // BUG 2: Floating-point summation without minor-unit integer normalization.
+-    let totalDebit = 0;
+-    let totalCredit = 0;
++    let totalDebitCents = 0;
++    let totalCreditCents = 0;
+     for (const line of request.lines) {
+-      if (line.amount <= 0) {
++      const cents = this.toCents(line.amount);
++      if (cents <= 0) {
+         throw new Error("Line amount must be positive.");
+       }
+       if (line.side === "debit") {
+-        totalDebit += line.amount;
++        totalDebitCents += cents;
+       } else {
+-        totalCredit += line.amount;
++        totalCreditCents += cents;
+       }
+     }
+ 
+-    if (totalDebit !== totalCredit) {
++    if (totalDebitCents !== totalCreditCents) {
+       throw new Error("Unbalanced journal entry.");
+     }
+ 
+     const entry: PostedJournalEntry = {
+       entryId: `je_${this.nextId++}`,
+       idempotencyKey: request.idempotencyKey,
+       lines: request.lines.map((l) => ({ ...l })),
+-      totalDebit,
+-      totalCredit,
++      totalDebit: totalDebitCents / 100,
++      totalCredit: totalCreditCents / 100,
+     };
+ 
+     this.entries.push(entry);
+     this.byIdempotencyKey.set(request.idempotencyKey, entry);
++    this.digestsByKey.set(request.idempotencyKey, payloadDigest);
+     return entry;
+   }
+ 
+   allocateTaxSplit(grossAmount: number, weights: number[]): number[] {
+     if (weights.length === 0) {
+       throw new Error("At least one weight is required.");
+     }
+     const totalWeight = weights.reduce((a, b) => a + b, 0);
+     if (totalWeight <= 0) {
+       throw new Error("Total weight must be positive.");
+     }
+ 
+-    // BUG 3: Independent per-line rounding can drift from grossAmount.
+-    return weights.map((w) => Math.round((grossAmount * (w / totalWeight)) * 100) / 100);
++    const grossCents = this.toCents(grossAmount);
++    const baseCents = weights.map((w) => Math.floor((grossCents * w) / totalWeight));
++    let remainder = grossCents - baseCents.reduce((a, b) => a + b, 0);
++
++    for (let i = 0; i < baseCents.length && remainder > 0; i++) {
++      baseCents[i] += 1;
++      remainder -= 1;
++    }
++
++    return baseCents.map((c) => c / 100);
+   }

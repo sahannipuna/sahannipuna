@@ -1,6 +1,6 @@
 # Sahan Nipuna
 
-Software Engineer (Kandy, Sri Lanka · Remote) building full-stack ERPs, local-first desktop systems, and grounded RAG pipelines. Completing **BSc (Hons) in Computer Science** (University of Bedfordshire at SLIIT City UNI, expected 2027–2028) after **HND in IT** (2024–2026) and **CPITA** (SLIIT, 2023).
+I'm a Computer Science undergraduate working as a Full-Stack Software and Web Developer, building multi-tenant ERPs, offline-first desktop systems, and grounded RAG pipelines. Teams get end-to-end ownership with fewer handoffs: clean architecture, fast root-cause debugging, and test-backed releases that hold up in production.
 
 ## Focus Areas (Remotefolio / Benchmark Alignment)
 - **Languages:** TypeScript, Python, C# / .NET, JavaScript, SQL

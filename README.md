@@ -1,56 +1,59 @@
 # Sahan Nipuna
 
-I'm a Computer Science undergraduate working as a Full-Stack Software and Web Developer, building multi-tenant ERPs, offline-first desktop systems, and grounded RAG pipelines. Teams get end-to-end ownership with fewer handoffs: clean architecture, fast root-cause debugging, and test-backed releases that hold up in production.
+**Full-Stack Software Engineer · Computer Science Undergraduate**  
+Building multi-tenant ERPs, offline-first desktop systems, AI/RAG pipelines, and production web platforms. Teams get end-to-end ownership with fewer handoffs: clean architecture, disciplined debugging, and test-backed releases that hold up in production.
 
-[![Location](https://img.shields.io/badge/Kandy%2C_Sri_Lanka-Remote-0F172A?style=flat-square)](https://github.com/sahannipuna)
-[![Email](https://img.shields.io/badge/Email-sahannipun3%40gmail.com-0284C7?style=flat-square&logo=gmail&logoColor=white)](mailto:sahannipun3@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahan_Nipuna-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahan-nipuna-7113292a6)
-[![GitHub](https://img.shields.io/badge/GitHub-sahannipuna-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sahannipuna)
+📍 Kandy, Sri Lanka · Remote (GMT+05:30) · ✉️ sahannipun3@gmail.com · [LinkedIn](https://www.linkedin.com/in/sahan-nipuna-7113292a6)
 
-🧭 [How I Work](#how-i-work) · [Flagship Systems](#flagship-systems) · [Challenge Proof](#challenge-proof) · [Stack & Education](#stack--education)
+[Engineering Focus](#engineering-focus) · [Flagship Projects](#flagship-projects) · [Public Proof](#public-engineering-proof) · [Tech Stack](#tech-stack) · [Education](#education)
 
 ---
 
-<a id="how-i-work"></a>
-## ⚡ How I Work
+## Engineering Focus
 
-- **Root-Cause Debugging & Latency/Index Profiling:** Tracing regressions across REST APIs, JWT/HttpOnly auth and session layers, SQL/`pgvector` indexes, and Playwright E2E suites before optimizing.
-- **Data Structures & Algorithms in Practice:** Applying B-tree vs. HNSW indexing trade-offs, SHA-256 session and deduplication hashing, deterministic sentence-boundary chunking, and transactional state machines.
-- **Behavior-Based Test Harnesses:** Turning real codebase bugs into reproducible environments with invariant-based tests that accept any valid solution, and dropping ambiguous tasks early.
+- **Full-Stack & Systems Architecture:** Designing maintainable, typed systems across React/Next.js frontends, Node.js/NestJS and ASP.NET Core backends, and relational databases (PostgreSQL, SQLite, Prisma).
+- **Applied AI & Data Integrity:** Building deterministic RAG pipelines with `pgvector` (HNSW indexing), structured JSON outputs, and provenance checks—alongside double-entry ledger logic, idempotency, and RBAC security.
+- **Debugging & Automated Verification:** Isolating root causes across APIs, auth flows, SQL queries, and UI state, backed by reproducible environments, Playwright E2E suites, and `xUnit` / behavior-based invariant tests.
 
 ---
 
-<a id="flagship-systems"></a>
-## 🏗️ Flagship Systems
+## Flagship Projects
 
-| System | Domain | Architecture & Verification | Stack |
+| Project | Domain | Engineering Highlights | Stack |
 | :--- | :--- | :--- | :--- |
-| **Nexora AccBots v1.0.0** | FinTech ERP | Multi-tenant double-entry ledger, SL/UAE tax calculators, JWT/HttpOnly auth with SHA-256 session digests, RBAC telemetry, **15 Playwright E2E suites** | TypeScript, Next.js, Node.js, PostgreSQL, Supabase, Cloudflare R2, Playwright |
-| **DocuGrounded RAG** | Applied AI | Deterministic chunking, PostgreSQL 16 (`pgvector` HNSW), structured JSON synthesis, provenance citation checks | Python, TypeScript, PostgreSQL 16, `pgvector`, Gemini 2.5 Flash, Docker |
-| **Hardware Store POS** | Desktop / Local-First | Offline-first MVVM desktop POS with multi-unit inventory, local SQLite commits, Supabase sync, `xUnit` tests | C#, .NET 10 LTS, Avalonia UI 12, SQLite, EF Core 10, `xUnit` |
-| **Multi-Vendor E-Commerce Marketplace** | Commerce *(In Progress)* | Multi-vendor storefront, catalog, order management, and courier integrations | Next.js 15, NestJS, PostgreSQL, Prisma, Cloudflare R2 |
+| **Nexora AccBots v1.0.0** | FinTech / ERP | Multi-tenant double-entry general ledger (Trial Balance & P&L), SL/UAE tax calculators, JWT/HttpOnly auth with SHA-256 session digests, RBAC telemetry, 15 Playwright E2E suites | TypeScript, Next.js, Node.js, PostgreSQL, Playwright |
+| **DocuGrounded RAG** | Applied AI / RAG | Deterministic document chunking, PostgreSQL 16 (`pgvector` HNSW) vector search, structured JSON synthesis, inline provenance & evaluation checks | Python, TypeScript, PostgreSQL 16, Docker |
+| **Hardware Store POS** | Local-First Desktop | Offline-first cross-platform MVVM POS with multi-unit inventory, transactional SQLite local commits, Supabase cloud sync, and `xUnit` test coverage | C#, .NET 10 LTS, Avalonia UI 12, SQLite, Supabase |
+| **Global Multi-Vendor Marketplace** *(In Progress)* | E-Commerce Platform | Modular monorepo with multi-currency/language readiness, Stripe/PayHere payments, Cloudflare R2 storage, local courier adapters, and E2E test suites | Next.js 15, NestJS, PostgreSQL, Prisma ORM |
+| **Kairo** | AI SaaS Frontend | Modular single-page dashboard for AI-assisted social media scheduling and workflow automation | React 19, Vite, TypeScript, Tailwind CSS v4 |
 
-> 📦 **Production & Local-First Focus:** Systems are built around strict data invariants—ACID double-entry balancing, local SQLite commit queues with cloud sync, and deterministic retrieval provenance.
-
----
-
-<a id="challenge-proof"></a>
-## 🧪 Coding Challenge Proof
-
-- **[`coding-challenge-samples/`](./coding-challenge-samples/):** Sanitized, educational coding challenge modeled after double-entry ledger rounding and idempotency bugs—complete with [`problem.md`](./coding-challenge-samples/problem.md), a zero-secret [`env/`](./coding-challenge-samples/env/) baseline, behavior-based invariant [`tests/`](./coding-challenge-samples/tests/ledger.behavior.test.ts), and a [`solution.patch`](./coding-challenge-samples/solution.patch).
-- **Confidentiality:** Proprietary client repositories remain private; all public samples are fully sanitized.
+**Additional Web Builds (Private):** `Tourism-Website` (Serendib — Next.js, Prisma, PostgreSQL, Vercel) · `saliya-tex-tailors` (TypeScript) · `Saloon-Booking-Website` (TypeScript) · `Construction-website-` (JavaScript).
 
 ---
 
-<a id="stack--education"></a>
-## 🛠️ Stack & 🎓 Education
+## Public Engineering Proof
+
+- **[`coding-challenge-samples/`](./coding-challenge-samples/)** — Sanitized double-entry ledger rounding and idempotency challenge modeled after real backend failure modes. Includes `problem.md`, a zero-secret `env/` baseline, behavior-based invariant tests (`tests/`), and a reference `solution.patch`.
+- **Confidentiality:** Proprietary and client repositories remain private; all public samples are sanitized and reproducible.
+
+---
+
+## Tech Stack
 
 - **Languages:** TypeScript, Python, C#, JavaScript, SQL
-- **Frontend & Desktop:** React, Next.js, Tailwind CSS, Avalonia UI (.NET 10)
-- **Backend & Data:** Node.js, Express.js, NestJS, ASP.NET Core, PostgreSQL (`pgvector`), Prisma, Supabase, SQLite
-- **QA & Infra:** Playwright, `xUnit`, Docker, GitHub Actions, Cloudflare R2
-- **Education:** BSc (Hons) Computer Science candidate (University of Bedfordshire at SLIIT City UNI) · HND in IT · CPITA foundations (SLIIT)
+- **Frontend & Desktop:** React 19, Next.js 15, Vite, Tailwind CSS v4, Avalonia UI 12 (MVVM)
+- **Backend & APIs:** Node.js, NestJS, Express, ASP.NET Core, REST APIs
+- **Databases & AI:** PostgreSQL 16 (`pgvector` HNSW), Prisma ORM, Supabase, SQLite, RAG Pipelines, Structured Synthesis
+- **Testing & DevOps:** Playwright, `xUnit`, Node Test Runner, Docker, Git, GitHub Actions, Cloudflare R2, Vercel
 
 ---
 
-📬 **Contact:** [sahannipun3@gmail.com](mailto:sahannipun3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sahan-nipuna-7113292a6) · [GitHub](https://github.com/sahannipuna)
+## Education
+
+- **BSc (Hons) in Computer Science** — University of Bedfordshire at SLIIT City UNI *(in progress)*
+- **Higher National Diploma (HND) in IT** — SLIIT City UNI
+- **Certificate Programme in IT Applications (CPITA)** — SLIIT
+
+---
+
+<sub>Open to Software Engineering internships, junior/mid full-stack roles, and remote contract engineering opportunities.</sub>

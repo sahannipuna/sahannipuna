@@ -27,10 +27,10 @@ Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipe
 
 ## Practice & Dental SaaS
 
-| Project | Repo | Visibility | Highlights | Stack |
+| Project | Repo | Live / Repo | Highlights | Stack |
 | :--- | :--- | :--- | :--- | :--- |
-| **BenefitFlow** | `benefitflow` | — | US dental insurance verification & benefits tracking SaaS (carrier verification, eligibility workflows, session-based auth, interactive Cedar Creek Dental demo view) | Next.js 15 (App Router), Tailwind CSS, Prisma ORM, PostgreSQL (Neon), Vercel |
-| **Chairside Flow** | `chairside-flow` | Public | Chairside clinical/practice workflow web application | TypeScript |
+| **BenefitFlow** | `benefitflow` | [Live Demo](https://benefitflow-rho.vercel.app/login) | US dental insurance verification & benefits tracking SaaS (carrier verification, eligibility workflows, session-based auth, interactive Cedar Creek Dental demo view) | Next.js 15 (App Router), TypeScript, Tailwind CSS, Prisma ORM, PostgreSQL (Neon), Vercel |
+| **Chairside Flow** | `chairside-flow` | [Public Repo](https://github.com/sahannipuna/chairside-flow) | Chairside clinical/practice workflow web application | TypeScript |
 | **SmileSuite Hub** | `SmileSuite-Hub` | — | Dental practice management & suite hub | TypeScript |
 
 ---
@@ -54,12 +54,12 @@ Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipe
 
 <br>
 
-| Repository | Language | Focus |
-| :--- | :--- | :--- |
-| **`Tourism-Website`** *(Serendib)* | TypeScript | Full-stack stays, tours, and experiences booking platform deployed on Vercel with Next.js, Prisma ORM, and PostgreSQL. |
-| **`saliya-tex-tailors`** | TypeScript | Responsive tailoring and textile business web app with modular TypeScript components and customer inquiry flows. |
-| **`Saloon-Booking-Website`** | TypeScript | Service catalog and appointment scheduling web app built for fast mobile booking. |
-| **`Construction-website-`** | JavaScript | Responsive construction portfolio and services site designed for clear project discovery and direct client inquiries. |
+| Repository | Language | Live | Focus |
+| :--- | :--- | :--- | :--- |
+| **`Tourism-Website`** *(Serendib)* | TypeScript | [Live Demo](https://tourism-website-ten-iota.vercel.app) | Full-stack stays, tours, and experiences booking platform deployed on Vercel with Next.js, Prisma ORM, and PostgreSQL. |
+| **`saliya-tex-tailors`** | TypeScript | — | Responsive tailoring and textile business web app with modular TypeScript components and customer inquiry flows. |
+| **`Saloon-Booking-Website`** | TypeScript | — | Service catalog and appointment scheduling web app built for fast mobile booking. |
+| **`Construction-website-`** | JavaScript | — | Responsive construction portfolio and services site designed for clear project discovery and direct client inquiries. |
 
 </details>
 
@@ -67,7 +67,7 @@ Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipe
 
 ## Public Engineering Proof
 
-- **[`coding-challenge-samples/`](./coding-challenge-samples/)** — Sanitized double-entry ledger rounding and idempotency challenge modeled after real backend failure modes. Includes `problem.md`, a zero-secret `env/` baseline, behavior-based invariant tests (`tests/`), and a clean `solution.patch`.
+- **[`coding-challenge-samples/`](./coding-challenge-samples/)** ([GitHub](https://github.com/sahannipuna/coding-challenge-samples)) — Sanitized double-entry ledger rounding and idempotency challenge modeled after real backend failure modes. Includes `problem.md`, a zero-secret `env/` baseline, behavior-based invariant tests (`tests/`), and a clean `solution.patch`.
 - **Confidentiality:** Proprietary and client repositories remain private; all public samples are sanitized and reproducible.
 
 <details>

@@ -3,13 +3,13 @@
 # Sahan Nipuna
 
 **Full-Stack Software Engineer · AI & Systems Builder · CS Undergraduate**  
-Building multi-tenant FinTech ERPs, grounded RAG pipelines, offline-first desktop apps, and production web platforms.
+Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipelines, offline-first desktop apps, and production web platforms.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahan-nipuna-7113292a6)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahannipun3@gmail.com)
-[![Location](https://img.shields.io/badge/Sri_Lanka-GMT+05:30-111827?style=for-the-badge)](https://github.com/sahannipuna)
+[![Location](https://img.shields.io/badge/Sri_Lanka-UTC_%2B05%3A30-111827?style=for-the-badge)](https://github.com/sahannipuna)
 
-[Core Pillars](#core-engineering-pillars) · [Flagship Systems](#flagship-systems) · [Client & Web Builds](#client--web-builds-private) · [Public Proof](#public-engineering-proof) · [Tech Stack](#tech-stack) · [Education](#education)
+[Core Pillars](#core-engineering-pillars) · [Practice & Dental SaaS](#practice--dental-saas) · [Flagship Systems](#flagship-systems) · [Client & Web Builds](#client--web-builds-private) · [Public Proof](#public-engineering-proof) · [Tech Stack](#tech-stack) · [Education](#education)
 
 </div>
 
@@ -22,6 +22,16 @@ Building multi-tenant FinTech ERPs, grounded RAG pipelines, offline-first deskto
 | **Full-Stack & Software Systems** | Typed end-to-end applications across React 19 / Next.js 15 frontends, Node.js / NestJS and ASP.NET Core backends, and relational databases (PostgreSQL, SQLite, Prisma ORM). |
 | **AI & Data Integrity** | Deterministic RAG pipelines using PostgreSQL 16 (`pgvector` HNSW indexing), structured JSON synthesis, inline provenance citations, and double-entry ledger logic with idempotency checks. |
 | **Debugging & Automated QA** | Root-cause debugging across APIs, auth flows, SQL queries, and UI state—backed by Playwright E2E suites, `xUnit`, and behavior-based invariant test harnesses. |
+
+---
+
+## Practice & Dental SaaS
+
+| Project | Repo | Visibility | Highlights | Stack |
+| :--- | :--- | :--- | :--- | :--- |
+| **BenefitFlow** | `benefitflow` | — | US dental insurance verification & benefits tracking SaaS (carrier verification, eligibility workflows, session-based auth, interactive Cedar Creek Dental demo view) | Next.js 15 (App Router), Tailwind CSS, Prisma ORM, PostgreSQL (Neon), Vercel |
+| **Chairside Flow** | `chairside-flow` | Public | Chairside clinical/practice workflow web application | TypeScript |
+| **SmileSuite Hub** | `SmileSuite-Hub` | — | Dental practice management & suite hub | TypeScript |
 
 ---
 
@@ -75,9 +85,9 @@ node --test --experimental-strip-types ../tests/ledger.behavior.test.ts
 ## Tech Stack
 
 - **Languages:** TypeScript, Python, C#, JavaScript, SQL
-- **Frontend & Desktop:** React 19, Next.js 15, Vite, Tailwind CSS v4, Avalonia UI 12 (MVVM)
+- **Frontend & Desktop:** React 19, Next.js 15 (App Router), Vite, Tailwind CSS v4, Avalonia UI 12 (MVVM)
 - **Backend & APIs:** Node.js, NestJS, Express, ASP.NET Core, REST APIs
-- **Databases & AI:** PostgreSQL 16 (`pgvector` HNSW), Prisma ORM, Supabase, SQLite, RAG Pipelines, Structured Synthesis
+- **Databases & AI:** PostgreSQL 16 (`pgvector` HNSW), Prisma ORM, Neon, Supabase, SQLite, RAG Pipelines, Structured Synthesis
 - **Testing & DevOps:** Playwright, `xUnit`, Node Test Runner, Docker, Git, GitHub Actions, Cloudflare R2, Vercel
 
 ---
@@ -87,7 +97,3 @@ node --test --experimental-strip-types ../tests/ledger.behavior.test.ts
 - **BSc (Hons) in Computer Science** — University of Bedfordshire at SLIIT City UNI *(in progress)*
 - **Higher National Diploma (HND) in IT** — SLIIT City UNI
 - **Certificate Programme in IT Applications (CPITA)** — SLIIT
-
----
-
-<sub>Open to Software Engineering internships, junior/mid full-stack roles, and remote contract engineering opportunities.</sub>

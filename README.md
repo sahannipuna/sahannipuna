@@ -27,23 +27,23 @@ Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipe
 
 ## Practice & Dental SaaS
 
-| Project | Repo | Live / Repo | Highlights | Stack |
+| Project | Repo | Description | Stack | Live / Repo |
 | :--- | :--- | :--- | :--- | :--- |
-| **BenefitFlow** | `benefitflow` | [Live Demo](https://benefitflow-rho.vercel.app/login) | US dental insurance verification & benefits tracking SaaS (carrier verification, eligibility workflows, session-based auth, interactive Cedar Creek Dental demo view) | Next.js 15 (App Router), TypeScript, Tailwind CSS, Prisma ORM, PostgreSQL (Neon), Vercel |
-| **Chairside Flow** | `chairside-flow` | [Public Repo](https://github.com/sahannipuna/chairside-flow) | Chairside clinical/practice workflow web application | TypeScript |
-| **SmileSuite Hub** | `SmileSuite-Hub` | — | Dental practice management & suite hub | TypeScript |
+| **BenefitFlow** | `benefitflow` | US dental insurance verification & benefits tracking SaaS (carrier verification, eligibility workflows, session-based auth, interactive Cedar Creek Dental demo view). | Next.js 15, TypeScript, Tailwind CSS, Prisma ORM, PostgreSQL (Neon), Vercel | [Live Demo](https://benefitflow-rho.vercel.app/login) |
+| **SmileSuite Hub** | `SmileSuite-Hub` | Dental practice management & suite hub featuring ReviewLoop, ChairFill, and TreatmentNudge modules. | TypeScript, Vercel | [Live Demo](https://smilesuite-hub.vercel.app) |
+| **Chairside Flow** | `chairside-flow` | Chairside clinical and dental practice workflow web application. | TypeScript | [Repository](https://github.com/sahannipuna/chairside-flow) |
 
 ---
 
 ## Flagship Systems
 
-| Project | Repo | Domain | Highlights | Stack |
-| :--- | :--- | :--- | :--- | :--- |
-| **Nexora AccBots v1.0.0** | `AccBot` *(Private)* | FinTech / ERP | Multi-tenant double-entry general ledger (Trial Balance & P&L), SL/UAE tax calculators, JWT/HttpOnly auth (SHA-256 session digests), RBAC telemetry, 15 Playwright E2E suites | TypeScript, Next.js, Node.js, PostgreSQL, Playwright |
-| **DocuGrounded RAG** | *(Private)* | Applied AI / RAG | Deterministic document chunking, PostgreSQL 16 (`pgvector` HNSW) vector search, structured JSON synthesis, inline provenance & evaluation checks | Python, TypeScript, PostgreSQL 16, Docker |
-| **Hardware Store POS** | `POS-` *(Private)* | Local-First Desktop | Offline-first cross-platform MVVM POS, multi-unit inventory, transactional SQLite local commits, Supabase cloud sync, `xUnit` test coverage | C#, .NET 10 LTS, Avalonia UI 12, SQLite, Supabase |
-| **Global Multi-Vendor Marketplace** | *(In Progress)* | E-Commerce Platform | Modular monorepo with multi-currency/language readiness, Stripe/PayHere payments, Cloudflare R2 storage, local courier adapters | Next.js 15, NestJS, PostgreSQL, Prisma ORM |
-| **Kairo** | *(Private)* | AI SaaS Frontend | Single-page dashboard for AI-assisted social media scheduling and workflow automation | React 19, Vite, TypeScript, Tailwind CSS v4 |
+| Project | Repo | Domain | Highlights | Stack | Live / Repo |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Nexora AccBots v1.0.0** | `AccBot` (Private) | FinTech / ERP | Multi-tenant double-entry general ledger (Trial Balance & P&L), SL/UAE tax calculators, JWT/HttpOnly auth (SHA-256 session digests), RBAC telemetry, 15 Playwright E2E suites | TypeScript, Next.js, Node.js, PostgreSQL, Playwright, Vercel | [Live Demo](https://acc-bot-eight.vercel.app) |
+| **DocuGrounded RAG** | (Private) | Applied AI / RAG | Deterministic document chunking, PostgreSQL 16 (`pgvector` HNSW) vector search, structured JSON synthesis, inline provenance & evaluation checks | Python, TypeScript, PostgreSQL 16, Docker | Private |
+| **Hardware Store POS** | `POS-` (Private) | Local-First Desktop | Offline-first cross-platform MVVM POS, multi-unit inventory, transactional SQLite local commits, Supabase cloud sync, `xUnit` test coverage | C#, .NET 10 LTS, Avalonia UI 12, SQLite, Supabase | Private |
+| **Global Multi-Vendor Marketplace** | (In Progress) | E-Commerce Platform | Modular monorepo with multi-currency/language readiness, Stripe/PayHere payments, Cloudflare R2 storage, local courier adapters | Next.js 15, NestJS, PostgreSQL, Prisma ORM | In Progress |
+| **Kairo** | (Private) | AI SaaS Frontend | Single-page dashboard for AI-assisted social media scheduling and workflow automation | React 19, Vite, TypeScript, Tailwind CSS v4 | Private |
 
 ---
 
@@ -54,12 +54,12 @@ Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipe
 
 <br>
 
-| Repository | Language | Live | Focus |
+| Repository | Language | Focus | Live Demo |
 | :--- | :--- | :--- | :--- |
-| **`Tourism-Website`** *(Serendib)* | TypeScript | [Live Demo](https://tourism-website-ten-iota.vercel.app) | Full-stack stays, tours, and experiences booking platform deployed on Vercel with Next.js, Prisma ORM, and PostgreSQL. |
-| **`saliya-tex-tailors`** | TypeScript | — | Responsive tailoring and textile business web app with modular TypeScript components and customer inquiry flows. |
-| **`Saloon-Booking-Website`** | TypeScript | — | Service catalog and appointment scheduling web app built for fast mobile booking. |
-| **`Construction-website-`** | JavaScript | — | Responsive construction portfolio and services site designed for clear project discovery and direct client inquiries. |
+| **Tourism-Website (Serendib)** | TypeScript | Full-stack stays, tours, and experiences booking platform built with Next.js, Prisma ORM, and PostgreSQL. | [Live Demo](https://tourism-website-ten-iota.vercel.app) |
+| **saliya-tex-tailors** | TypeScript | Responsive tailoring and textile business web app with modular TypeScript components and customer inquiry flows. | [Live Demo](https://saliya-tex-tailors.vercel.app) |
+| **Saloon-Booking-Website** | TypeScript | Service catalog and appointment scheduling web app built for fast mobile booking. | [Live Demo](https://saloon-booking-website-flame.vercel.app) |
+| **Construction-website-** | JavaScript | Responsive construction portfolio and services site designed for clear project discovery and direct client inquiries. | Private |
 
 </details>
 
@@ -67,7 +67,7 @@ Building multi-tenant FinTech ERPs, dental practice SaaS apps, grounded RAG pipe
 
 ## Public Engineering Proof
 
-- **[`coding-challenge-samples/`](./coding-challenge-samples/)** ([GitHub](https://github.com/sahannipuna/coding-challenge-samples)) — Sanitized double-entry ledger rounding and idempotency challenge modeled after real backend failure modes. Includes `problem.md`, a zero-secret `env/` baseline, behavior-based invariant tests (`tests/`), and a clean `solution.patch`.
+- **[`coding-challenge-samples/`](./coding-challenge-samples/)** ([github.com/sahannipuna/coding-challenge-samples](https://github.com/sahannipuna/coding-challenge-samples)) — Sanitized double-entry ledger rounding and idempotency challenge modeled after real backend failure modes. Includes `problem.md`, zero-secret `env/` baseline, behavior-based invariant tests (`tests/`), and `solution.patch`.
 - **Confidentiality:** Proprietary and client repositories remain private; all public samples are sanitized and reproducible.
 
 <details>
@@ -85,9 +85,9 @@ node --test --experimental-strip-types ../tests/ledger.behavior.test.ts
 ## Tech Stack
 
 - **Languages:** TypeScript, Python, C#, JavaScript, SQL
-- **Frontend & Desktop:** React 19, Next.js 15 (App Router), Vite, Tailwind CSS v4, Avalonia UI 12 (MVVM)
+- **Frontend & Desktop:** React 19, Next.js 15, Vite, Tailwind CSS v4, Avalonia UI 12 (MVVM)
 - **Backend & APIs:** Node.js, NestJS, Express, ASP.NET Core, REST APIs
-- **Databases & AI:** PostgreSQL 16 (`pgvector` HNSW), Prisma ORM, Neon, Supabase, SQLite, RAG Pipelines, Structured Synthesis
+- **Databases & AI:** PostgreSQL 16 (`pgvector` HNSW), Neon, Prisma ORM, Supabase, SQLite, RAG Pipelines, Structured Synthesis
 - **Testing & DevOps:** Playwright, `xUnit`, Node Test Runner, Docker, Git, GitHub Actions, Cloudflare R2, Vercel
 
 ---
